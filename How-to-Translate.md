@@ -70,7 +70,7 @@ So, that's pretty much the basics.
 
 
 # Wait!
-Before you translate, you may come across texts containing weird words like "<CLT=cltSTRONG>" and "%command_name%". We'll figure out how to deal with them in the next page.
+Before you translate, you may come across texts containing weird words like "<CLT=cltSTRONG>" and "%command_name%". We'll figure out how to deal with them on the next page.
 
 
 

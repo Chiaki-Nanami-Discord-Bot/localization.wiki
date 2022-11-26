@@ -2,6 +2,8 @@
 
 You can translate in any method you want. For now, I'll cover the most convenient way which is editing the files directly on Github. If you have questions, feel free to ask on the [support server](https://discord.gg/r9kGQxc6GD).
 
+Before you proceed, you need to login a Github account. If you haven't got a Github account, you will need to create one by [signing up](https://github.com/signup) of course.
+
 ## Step 1
 Go to the [main page](https://github.com/Chiaki-Nanami-Discord-Bot/localization).
 
